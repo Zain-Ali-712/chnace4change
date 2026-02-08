@@ -1,16 +1,18 @@
+'use client';
+
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 
 export default function Header() {
-    // In a real app, we'd use usePathname to determine active state.
-    // Since this is a single page landing for now, we'll hardcode "Home" as active or use simple logic.
-    // For now, let's just style "Home" as active based on the requirement.
+    const pathname = usePathname();
+
     const navItems = [
-        { name: 'Home', href: '/', active: true },
-        { name: 'Adopt', href: '/adopt', active: false },
-        { name: 'Donate', href: '/donate', active: false },
-        { name: 'Foster', href: '/foster', active: false },
-        { name: 'Surrender', href: '/surrender', active: false },
+        { name: 'Home', href: '/' },
+        { name: 'Adopt', href: '/adopt' },
+        { name: 'Donate', href: '/donate' },
+        { name: 'Foster', href: '/foster' },
+        { name: 'Surrender', href: '/surrender' },
     ];
 
     return (
@@ -39,9 +41,9 @@ export default function Header() {
                         <Link
                             key={item.name}
                             href={item.href}
-                            className={`relative text-sm font-semibold tracking-wide transition-all duration-300 px-4 py-2 rounded-full ${item.active
-                                ? 'text-white bg-teal-600 shadow-md'
-                                : 'text-slate-600 hover:text-teal-600 hover:bg-teal-50'
+                            className={`relative text-sm font-semibold tracking-wide transition-all duration-300 px-4 py-2 rounded-full ${pathname === item.href
+                                    ? 'text-white bg-teal-600 shadow-md'
+                                    : 'text-slate-600 hover:text-teal-600 hover:bg-teal-50'
                                 }`}
                         >
                             {item.name}

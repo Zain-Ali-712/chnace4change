@@ -25,11 +25,35 @@ export default function JoinTeam() {
 
     return (
         <section className="relative py-12 lg:py-16 bg-gradient-to-br from-slate-50 via-white to-teal-50 overflow-hidden">
+            {/* Curved Top with Dog Icon */}
+            <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-r from-teal-700/30 via-teal-600/30 to-teal-700/30">
+                <svg className="absolute bottom-0 w-full h-24" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                    <path d="M0,0 C480,100 960,100 1440,0 L1440,100 L0,100 Z" fill="url(#joinTeamGradient)" />
+                    <defs>
+                        <linearGradient id="joinTeamGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stopColor="#f1f5f9" />
+                            <stop offset="50%" stopColor="#ffffff" />
+                            <stop offset="100%" stopColor="#ccfbf1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                {/* Dog Icon1 on Left Side */}
+                <div className="absolute top-[80%] left-8 lg:left-16 -translate-y-1/2 z-10">
+                    <Image
+                        src="/dog-icon1.png"
+                        alt="Dogs Icon"
+                        width={140}
+                        height={140}
+                        className="object-contain drop-shadow-lg"
+                    />
+                </div>
+            </div>
+
             {/* Decorative Background */}
             <div className="absolute top-0 left-0 w-96 h-96 bg-teal-100 rounded-full blur-3xl opacity-30 -z-10"></div>
             <div className="absolute bottom-0 right-0 w-96 h-96 bg-orange-100 rounded-full blur-3xl opacity-25 -z-10"></div>
 
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-16">
                 {/* Centered Header */}
                 <div className="text-center max-w-3xl mx-auto mb-16">
                     <div className="flex items-center justify-center gap-3 mb-6">

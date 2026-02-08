@@ -15,8 +15,30 @@ export default function Mission() {
             {/* Decorative Background Elements */}
             <div className="absolute top-0 right-0 w-96 h-96 bg-teal-100 rounded-full blur-3xl opacity-40 -z-10"></div>
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-orange-100 rounded-full blur-3xl opacity-20 -z-10"></div>
-
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            {/* Curved Top with Dog Icon */}
+            <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-r from-teal-400/30 via-teal-500/30 to-teal-600/30">
+                <svg className="absolute bottom-0 w-full h-24" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                    <path d="M0,0 C480,100 960,100 1440,0 L1440,100 L0,100 Z" fill="url(#missionGradient)" />
+                    <defs>
+                        <linearGradient id="missionGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stopColor="#ccfbf1" />
+                            <stop offset="50%" stopColor="#ffffff" />
+                            <stop offset="100%" stopColor="#f1f5f9" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                {/* Dog Icon2 on Right Side */}
+                <div className="absolute top-[70%] right-8 lg:right-16 -translate-y-1/2 z-10">
+                    <Image
+                        src="/dog-icon2.png"
+                        alt="Dogs Icon"
+                        width={180}
+                        height={180}
+                        className="object-contain drop-shadow-lg"
+                    />
+                </div>
+            </div>
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative">
                 {/* Top Section - Centered Mission Statement */}
                 <div className="text-center max-w-4xl mx-auto mb-16">
                     <span className="inline-block py-2 px-4 rounded-full bg-teal-100 text-teal-800 text-sm font-semibold tracking-wide uppercase mb-6 shadow-sm">

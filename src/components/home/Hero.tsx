@@ -3,7 +3,7 @@ import Button from '@/components/ui/Button';
 
 export default function Hero() {
     return (
-        <section className="relative overflow-hidden bg-slate-50 pt-12 pb-20 lg:pt-20 lg:pb-28 w-full">
+        <section className="relative overflow-hidden bg-slate-50 pt-12 pb-20 lg:pt-20 lg:pb-32 w-full">
             {/* Background Pattern - Flipped Horizontally */}
             <div className="absolute inset-0 bg-[url('/pattern-background.jpg')] opacity-20 mix-blend-multiply bg-cover bg-no-repeat pointer-events-none scale-x-[-1]"></div>
 
@@ -56,7 +56,7 @@ export default function Hero() {
                             </div>
 
                             {/* Bottom Floating Card Only */}
-                            <div className="absolute -bottom-10 -left-10 bg-white p-4 rounded-xl shadow-xl border border-teal-50 animate-float z-20 hidden sm:block">
+                            <div className="absolute -bottom-10 -right-10 bg-white p-4 rounded-xl shadow-xl border border-teal-50 animate-float z-20 hidden sm:block">
                                 <div className="flex items-center gap-3">
                                     <div className="p-2 bg-teal-100 rounded-full text-teal-600">
                                         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
@@ -72,6 +72,26 @@ export default function Hero() {
                     </div>
                 </div>
             </div>
-        </section>
+
+            {/* Curved Bottom */}
+            <div className="absolute bottom-0 left-0 right-0 h-16 sm:h-24 z-20">
+                <svg className="w-full h-full text-slate-50" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                    <path fill="currentColor" d="M0,100 C480,0 960,0 1440,100 Z"></path>
+                </svg>
+                {/* Centered Dog Icon in White Circle - Overlapping */}
+                <div className="absolute bottom-12 left-1/2 -translate-x-1/2 translate-y-1/2 z-30">
+                    <div className="w-20 h-20 sm:w-24 sm:h-24 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-slate-50">
+                        <div className="relative w-12 h-12 sm:w-16 sm:h-16">
+                            <Image
+                                src="/dogs-icon.png"
+                                alt="Dog Icon"
+                                fill
+                                className="object-contain"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section >
     );
 }

@@ -72,11 +72,21 @@ export default function FeaturedPets() {
 
     return (
         <section className="relative pt-16 pb-12 lg:pb-16 bg-white overflow-hidden">
-            {/* Curved Top - More Visible */}
-            <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-r from-teal-100 via-teal-50 to-orange-50">
+            {/* Curved Top with Dog Icon - More Visible */}
+            <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-r from-teal-700/30 via-teal-600/30 to-teal-700/30">
                 <svg className="absolute bottom-0 w-full h-24" viewBox="0 0 1440 100" preserveAspectRatio="none">
                     <path d="M0,0 C480,100 960,100 1440,0 L1440,100 L0,100 Z" fill="white" />
                 </svg>
+                {/* Dog Icon on Right Side */}
+                <div className="absolute top-[60%] right-8 lg:right-16 -translate-y-1/2 z-10">
+                    <Image
+                        src="/dogs-icon.png"
+                        alt="Dogs Icon"
+                        width={160}
+                        height={160}
+                        className="object-contain drop-shadow-lg"
+                    />
+                </div>
             </div>
 
             {/* Decorative Background */}
